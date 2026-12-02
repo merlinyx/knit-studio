@@ -39,8 +39,9 @@ HINTS: dict[str, dict[str, dict[str, Any]]] = {
                              step=0.05, show_if=PIXELS),
         "height_inches": dict(group="Image", label="Finished height (in)", default=4.0, min=0.1,
                               step=0.05, show_if=PIXELS),
-        "fill_outline": dict(group="Image", label="Drawing is an outline (fill it in)",
-                             help="Turn on for a closed black outline with a white inside."),
+        "fill_outline": dict(group="Image", label="Fill in closed outlines", default=True,
+                             help="Filled shapes are unaffected. Turn off to knit only the "
+                                  "drawn lines. A gap in the outline stops it from filling."),
         "invert": dict(group="Image", label="Light shape on dark background"),
         "stitch_gauge": dict(group="Gauge", label="Stitches per inch", min=0.1, step=0.1),
         "row_gauge": dict(group="Gauge", label="Spacer blocks per inch", min=0.1, step=0.1,
